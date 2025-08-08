@@ -1,0 +1,72 @@
+.container {
+  display: flex;
+  padding: 20px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.sidebar {
+  flex: 1;
+  margin-right: 20px;
+}
+
+.preview-image {
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.preview-placeholder {
+  width: 100%;
+  height: 250px;
+  background-color: #eee;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #777;
+}
+
+.form-area {
+  flex: 2;
+}
+
+.title {
+  color: #5a7d66;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+input[type="text"],
+textarea,
+input[type="file"] {
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 4px;
+  border: 1px solid #aaa;
+}
+
+.button-group {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  padding: 10px 20px;
+  border: none;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn.add {
+  background-color: #7ea78c;
+}
+
+.btn.reset {
+  background-color: #b24c4c;
+}
